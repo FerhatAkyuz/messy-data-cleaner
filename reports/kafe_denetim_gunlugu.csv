@@ -1,0 +1,23 @@
+step,column,action,cells,detail
+sütun adları,*,snake_case,8,
+eksik işaretleri,item,işaret → NaN,969,
+eksik işaretleri,quantity,işaret → NaN,479,
+eksik işaretleri,price_per_unit,işaret → NaN,533,
+eksik işaretleri,total_spent,işaret → NaN,502,
+eksik işaretleri,payment_method,işaret → NaN,3178,
+eksik işaretleri,location,işaret → NaN,3961,
+eksik işaretleri,transaction_date,işaret → NaN,460,
+tip dönüşümü,quantity,metin → sayı,9521,çözümlenemeyen 0
+tip dönüşümü,price_per_unit,metin → sayı,9467,çözümlenemeyen 0
+tip dönüşümü,total_spent,metin → sayı,9498,çözümlenemeyen 0
+tip dönüşümü,transaction_date,metin → tarih,9540,
+kural tabanlı geri kazanım (tur 1),price_per_unit,item→fiyat,479,
+kural tabanlı geri kazanım (tur 1),item,fiyat→ürün,468,
+kural tabanlı geri kazanım (tur 1),total_spent,toplam,479,
+kural tabanlı geri kazanım (tur 1),quantity,adet,456,
+kural tabanlı geri kazanım (tur 1),price_per_unit,birim fiyat,48,
+kural tabanlı geri kazanım (tur 2),item,fiyat→ürün,21,
+kalan eksikler,item,fiyatı iki ürüne ait → 'Belirsiz: A / B',474,
+kalan eksikler,item,NaN → 'Bilinmiyor',6,
+kalan eksikler,payment_method,NaN → 'Bilinmiyor',3178,
+kalan eksikler,location,NaN → 'Bilinmiyor',3961,

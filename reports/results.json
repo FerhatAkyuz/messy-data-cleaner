@@ -1,0 +1,1348 @@
+{
+  "cafe": {
+    "complete_rows_before": 0.3089,
+    "complete_rows_after": 0.95,
+    "missing_before": {
+      "item": 0.0969,
+      "quantity": 0.0479,
+      "price_per_unit": 0.0533,
+      "total_spent": 0.0502,
+      "payment_method": 0.3178,
+      "location": 0.3961,
+      "transaction_date": 0.046
+    },
+    "missing_after": {
+      "item": 0.048,
+      "quantity": 0.0023,
+      "price_per_unit": 0.0006,
+      "total_spent": 0.0023,
+      "payment_method": 0.3178,
+      "location": 0.3961,
+      "transaction_date": 0.046
+    },
+    "rounds": [
+      {
+        "round": 1,
+        "item→fiyat": 479,
+        "fiyat→ürün": 468,
+        "toplam": 479,
+        "adet": 456,
+        "birim fiyat": 48
+      },
+      {
+        "round": 2,
+        "item→fiyat": 0,
+        "fiyat→ürün": 21,
+        "toplam": 0,
+        "adet": 0,
+        "birim fiyat": 0
+      },
+      {
+        "round": 3,
+        "item→fiyat": 0,
+        "fiyat→ürün": 0,
+        "toplam": 0,
+        "adet": 0,
+        "birim fiyat": 0
+      }
+    ],
+    "ambiguous_items": 474,
+    "validation": {
+      "hidden": 38487,
+      "recovered": 29933,
+      "correct": 29933,
+      "recovery_rate": 0.777743,
+      "precision": 1.0,
+      "by_column": {
+        "item": {
+          "hidden": 15270,
+          "recovered_share": 0.491749,
+          "precision": 1.0
+        },
+        "quantity": {
+          "hidden": 7314,
+          "recovered_share": 0.9516,
+          "precision": 1.0
+        },
+        "price_per_unit": {
+          "hidden": 8240,
+          "recovered_share": 0.99017,
+          "precision": 1.0
+        },
+        "total_spent": {
+          "hidden": 7663,
+          "recovered_share": 0.953282,
+          "precision": 1.0
+        }
+      }
+    },
+    "arithmetic_violations": 0,
+    "mechanism_tests": [
+      {
+        "missing_column": "item",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 0.704001,
+        "p_value": 0.70328,
+        "effect": 0.010159,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "item",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.011823,
+        "p_value": 0.913414,
+        "effect": 0.001399,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "item",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 2.769078,
+        "p_value": 0.597182,
+        "effect": 0.017054,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "item",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 7.968852,
+        "p_value": 0.716091,
+        "effect": 0.028902,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "quantity",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 5.838067,
+        "p_value": 0.55878,
+        "effect": 0.025425,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "quantity",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 0.123823,
+        "p_value": 0.939966,
+        "effect": 0.00426,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "quantity",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.587751,
+        "p_value": 0.44329,
+        "effect": 0.009865,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "quantity",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 10.86908,
+        "p_value": 0.454296,
+        "effect": 0.033754,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "price_per_unit",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 6.205513,
+        "p_value": 0.515968,
+        "effect": 0.026213,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "price_per_unit",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 0.932685,
+        "p_value": 0.627292,
+        "effect": 0.011693,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "price_per_unit",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.460119,
+        "p_value": 0.497569,
+        "effect": 0.008729,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "price_per_unit",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 3.892755,
+        "p_value": 0.420714,
+        "effect": 0.02022,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "price_per_unit",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 12.528425,
+        "p_value": 0.32526,
+        "effect": 0.036239,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "total_spent",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 10.785589,
+        "p_value": 0.148249,
+        "effect": 0.034558,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "total_spent",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 3.718446,
+        "p_value": 0.155794,
+        "effect": 0.023347,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "total_spent",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.010851,
+        "p_value": 0.917037,
+        "effect": 0.00134,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "total_spent",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 5.203737,
+        "p_value": 0.267024,
+        "effect": 0.023378,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "total_spent",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 14.996677,
+        "p_value": 0.182649,
+        "effect": 0.039648,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "payment_method",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 15.192365,
+        "p_value": 0.033611,
+        "effect": 0.041015,
+        "effect_name": "Cramér's V",
+        "p_holm": 0.974723
+      },
+      {
+        "missing_column": "payment_method",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.015209,
+        "p_value": 0.901849,
+        "effect": 0.001587,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "payment_method",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 2.997755,
+        "p_value": 0.558201,
+        "effect": 0.017744,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "payment_method",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 11.093061,
+        "p_value": 0.4355,
+        "effect": 0.0341,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "location",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 21.413641,
+        "p_value": 0.003204,
+        "effect": 0.048694,
+        "effect_name": "Cramér's V",
+        "p_holm": 0.096115
+      },
+      {
+        "missing_column": "location",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 5.836805,
+        "p_value": 0.05402,
+        "effect": 0.02925,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "location",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 3.164603,
+        "p_value": 0.530667,
+        "effect": 0.018231,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "location",
+        "column": "month",
+        "test": "ki-kare (sd=11)",
+        "statistic": 5.694679,
+        "p_value": 0.89294,
+        "effect": 0.024432,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "transaction_date",
+        "column": "item",
+        "test": "ki-kare (sd=7)",
+        "statistic": 8.551553,
+        "p_value": 0.286475,
+        "effect": 0.030772,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "transaction_date",
+        "column": "payment_method",
+        "test": "ki-kare (sd=2)",
+        "statistic": 0.548743,
+        "p_value": 0.76005,
+        "effect": 0.008969,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "transaction_date",
+        "column": "location",
+        "test": "ki-kare (sd=1)",
+        "statistic": 0.564011,
+        "p_value": 0.452649,
+        "effect": 0.009664,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      },
+      {
+        "missing_column": "transaction_date",
+        "column": "quantity",
+        "test": "ki-kare (sd=4)",
+        "statistic": 1.574238,
+        "p_value": 0.813415,
+        "effect": 0.012859,
+        "effect_name": "Cramér's V",
+        "p_holm": 1.0
+      }
+    ],
+    "comparison": {
+      "rows": {
+        "raw": 10000,
+        "listwise": 3089,
+        "column": 8579,
+        "clean": 9500
+      },
+      "revenue": {
+        "listwise": 27605.5,
+        "column": 76623.5,
+        "clean": 89096.0,
+        "clean_known_item": 83955.0
+      },
+      "by_item": [
+        {
+          "item": "Cake",
+          "listwise": 3519.0,
+          "column": 9933.0,
+          "clean": 10404.0
+        },
+        {
+          "item": "Coffee",
+          "listwise": 2242.0,
+          "column": 6784.0,
+          "clean": 7808.0
+        },
+        {
+          "item": "Cookie",
+          "listwise": 1163.0,
+          "column": 3070.0,
+          "clean": 3598.0
+        },
+        {
+          "item": "Juice",
+          "listwise": 3735.0,
+          "column": 9984.0,
+          "clean": 10515.0
+        },
+        {
+          "item": "Salad",
+          "listwise": 6360.0,
+          "column": 16605.0,
+          "clean": 19095.0
+        },
+        {
+          "item": "Sandwich",
+          "listwise": 4772.0,
+          "column": 12956.0,
+          "clean": 13716.0
+        },
+        {
+          "item": "Smoothie",
+          "listwise": 4088.0,
+          "column": 12556.0,
+          "clean": 13344.0
+        },
+        {
+          "item": "Tea",
+          "listwise": 1726.5,
+          "column": 4735.5,
+          "clean": 5475.0
+        }
+      ]
+    },
+    "log": [
+      {
+        "step": "sütun adları",
+        "action": "snake_case",
+        "cells": 8
+      },
+      {
+        "step": "eksik işaretleri",
+        "action": "işaret → NaN",
+        "cells": 10082
+      },
+      {
+        "step": "tip dönüşümü",
+        "action": "metin → sayı",
+        "cells": 28486
+      },
+      {
+        "step": "tip dönüşümü",
+        "action": "metin → tarih",
+        "cells": 9540
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 1)",
+        "action": "item→fiyat",
+        "cells": 479
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 1)",
+        "action": "fiyat→ürün",
+        "cells": 468
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 1)",
+        "action": "toplam",
+        "cells": 479
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 1)",
+        "action": "adet",
+        "cells": 456
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 1)",
+        "action": "birim fiyat",
+        "cells": 48
+      },
+      {
+        "step": "kural tabanlı geri kazanım (tur 2)",
+        "action": "fiyat→ürün",
+        "cells": 21
+      },
+      {
+        "step": "kalan eksikler",
+        "action": "fiyatı iki ürüne ait → 'Belirsiz: A / B'",
+        "cells": 474
+      },
+      {
+        "step": "kalan eksikler",
+        "action": "NaN → 'Bilinmiyor'",
+        "cells": 7145
+      }
+    ]
+  },
+  "benchmark": {
+    "imputation": [
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "group_median",
+        "rmse_log": 1.397286,
+        "mape": 0.728251,
+        "mean_bias": -0.170839,
+        "sd_ratio": 0.815406,
+        "corr_bias": -0.091116,
+        "slope_bias": -0.298207
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "iterative",
+        "rmse_log": 0.29477,
+        "mape": 0.186315,
+        "mean_bias": 0.013754,
+        "sd_ratio": 1.055765,
+        "corr_bias": 0.00432,
+        "slope_bias": 0.016042
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "knn",
+        "rmse_log": 0.281867,
+        "mape": 0.176193,
+        "mean_bias": -0.006995,
+        "sd_ratio": 0.974391,
+        "corr_bias": 0.001858,
+        "slope_bias": -0.002261
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.150798,
+        "sd_ratio": 0.853936,
+        "corr_bias": -0.002875,
+        "slope_bias": 0.010125
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "mean",
+        "rmse_log": 1.068276,
+        "mape": 0.639691,
+        "mean_bias": -0.150798,
+        "sd_ratio": 0.810345,
+        "corr_bias": -0.056177,
+        "slope_bias": -0.239056
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "method": "median",
+        "rmse_log": 1.487665,
+        "mape": 0.769546,
+        "mean_bias": -0.183413,
+        "sd_ratio": 0.816075,
+        "corr_bias": -0.110883,
+        "slope_bias": -0.340302
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "group_median",
+        "rmse_log": 1.463741,
+        "mape": 0.734283,
+        "mean_bias": -0.424569,
+        "sd_ratio": 0.553328,
+        "corr_bias": -0.267644,
+        "slope_bias": -0.783425
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "iterative",
+        "rmse_log": 0.304845,
+        "mape": 0.189796,
+        "mean_bias": 0.03929,
+        "sd_ratio": 1.163248,
+        "corr_bias": 0.010854,
+        "slope_bias": 0.042254
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "knn",
+        "rmse_log": 0.291961,
+        "mape": 0.181856,
+        "mean_bias": -0.028745,
+        "sd_ratio": 0.919714,
+        "corr_bias": 0.005122,
+        "slope_bias": -0.016465
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.376235,
+        "sd_ratio": 0.647991,
+        "corr_bias": -0.009564,
+        "slope_bias": 0.002634
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "mean",
+        "rmse_log": 1.135658,
+        "mape": 0.63025,
+        "mean_bias": -0.376235,
+        "sd_ratio": 0.542343,
+        "corr_bias": -0.16132,
+        "slope_bias": -0.644074
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "method": "median",
+        "rmse_log": 1.609309,
+        "mape": 0.776348,
+        "mean_bias": -0.456029,
+        "sd_ratio": 0.55547,
+        "corr_bias": -0.349127,
+        "slope_bias": -0.906113
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "group_median",
+        "rmse_log": 1.620478,
+        "mape": 0.769578,
+        "mean_bias": -0.626384,
+        "sd_ratio": 0.34544,
+        "corr_bias": -0.513681,
+        "slope_bias": -1.244095
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "iterative",
+        "rmse_log": 0.302513,
+        "mape": 0.183785,
+        "mean_bias": 0.050448,
+        "sd_ratio": 1.240952,
+        "corr_bias": 0.015988,
+        "slope_bias": 0.052669
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "knn",
+        "rmse_log": 0.297468,
+        "mape": 0.184063,
+        "mean_bias": -0.069528,
+        "sd_ratio": 0.838618,
+        "corr_bias": 0.007099,
+        "slope_bias": -0.053854
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.556464,
+        "sd_ratio": 0.47069,
+        "corr_bias": -0.023016,
+        "slope_bias": -0.029554
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "mean",
+        "rmse_log": 1.264318,
+        "mape": 0.67707,
+        "mean_bias": -0.556464,
+        "sd_ratio": 0.33344,
+        "corr_bias": -0.29935,
+        "slope_bias": -1.042858
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "method": "median",
+        "rmse_log": 1.717535,
+        "mape": 0.795511,
+        "mean_bias": -0.648538,
+        "sd_ratio": 0.345614,
+        "corr_bias": -0.612521,
+        "slope_bias": -1.349831
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "group_median",
+        "rmse_log": 1.009766,
+        "mape": 0.643725,
+        "mean_bias": -0.03845,
+        "sd_ratio": 0.958738,
+        "corr_bias": -0.041451,
+        "slope_bias": -0.141218
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "iterative",
+        "rmse_log": 0.260865,
+        "mape": 0.165775,
+        "mean_bias": -0.002755,
+        "sd_ratio": 0.998285,
+        "corr_bias": 0.003071,
+        "slope_bias": -8.2e-05
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "knn",
+        "rmse_log": 0.262065,
+        "mape": 0.168646,
+        "mean_bias": -0.002068,
+        "sd_ratio": 0.993571,
+        "corr_bias": 0.001921,
+        "slope_bias": -0.001083
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.000352,
+        "sd_ratio": 0.999996,
+        "corr_bias": -5e-06,
+        "slope_bias": -0.000195
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "mean",
+        "rmse_log": 1.12975,
+        "mape": 0.752948,
+        "mean_bias": -0.000352,
+        "sd_ratio": 0.949324,
+        "corr_bias": -0.059582,
+        "slope_bias": -0.166524
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "method": "median",
+        "rmse_log": 1.01838,
+        "mape": 0.711153,
+        "mean_bias": -0.038404,
+        "sd_ratio": 0.956034,
+        "corr_bias": -0.049244,
+        "slope_bias": -0.16663
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "group_median",
+        "rmse_log": 1.007741,
+        "mape": 0.646065,
+        "mean_bias": -0.114972,
+        "sd_ratio": 0.865358,
+        "corr_bias": -0.1304,
+        "slope_bias": -0.423647
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "iterative",
+        "rmse_log": 0.260131,
+        "mape": 0.166202,
+        "mean_bias": -0.009244,
+        "sd_ratio": 0.991008,
+        "corr_bias": 0.009423,
+        "slope_bias": 0.000788
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "knn",
+        "rmse_log": 0.267468,
+        "mape": 0.171207,
+        "mean_bias": -0.006847,
+        "sd_ratio": 0.979773,
+        "corr_bias": 0.005978,
+        "slope_bias": -0.002487
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.000165,
+        "sd_ratio": 0.999932,
+        "corr_bias": 2e-05,
+        "slope_bias": 0.000519
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "mean",
+        "rmse_log": 1.130829,
+        "mape": 0.754198,
+        "mean_bias": -0.000165,
+        "sd_ratio": 0.83851,
+        "corr_bias": -0.184616,
+        "slope_bias": -0.502
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "method": "median",
+        "rmse_log": 1.017871,
+        "mape": 0.712834,
+        "mean_bias": -0.114093,
+        "sd_ratio": 0.856072,
+        "corr_bias": -0.157297,
+        "slope_bias": -0.500952
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "group_median",
+        "rmse_log": 1.007107,
+        "mape": 0.644073,
+        "mean_bias": -0.194291,
+        "sd_ratio": 0.751753,
+        "corr_bias": -0.230772,
+        "slope_bias": -0.70637
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "iterative",
+        "rmse_log": 0.258929,
+        "mape": 0.165508,
+        "mean_bias": -0.015035,
+        "sd_ratio": 0.985642,
+        "corr_bias": 0.01594,
+        "slope_bias": 0.000911
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "knn",
+        "rmse_log": 0.266896,
+        "mape": 0.17065,
+        "mean_bias": -0.011951,
+        "sd_ratio": 0.963701,
+        "corr_bias": 0.010083,
+        "slope_bias": -0.004798
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.000883,
+        "sd_ratio": 1.000749,
+        "corr_bias": 8e-05,
+        "slope_bias": 0.000876
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "mean",
+        "rmse_log": 1.126128,
+        "mape": 0.751679,
+        "mean_bias": -0.000883,
+        "sd_ratio": 0.70856,
+        "corr_bias": -0.319082,
+        "slope_bias": -0.83628
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "method": "median",
+        "rmse_log": 1.014702,
+        "mape": 0.706427,
+        "mean_bias": -0.193511,
+        "sd_ratio": 0.733589,
+        "corr_bias": -0.282458,
+        "slope_bias": -0.836414
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "group_median",
+        "rmse_log": 1.532369,
+        "mape": 0.764832,
+        "mean_bias": -0.187554,
+        "sd_ratio": 0.797819,
+        "corr_bias": -0.093028,
+        "slope_bias": -0.311717
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "iterative",
+        "rmse_log": 0.31531,
+        "mape": 0.185147,
+        "mean_bias": -0.024393,
+        "sd_ratio": 0.974236,
+        "corr_bias": 0.00398,
+        "slope_bias": -0.016173
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "knn",
+        "rmse_log": 0.31004,
+        "mape": 0.189617,
+        "mean_bias": -0.032321,
+        "sd_ratio": 0.936036,
+        "corr_bias": 0.002191,
+        "slope_bias": -0.024151
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.163618,
+        "sd_ratio": 0.833961,
+        "corr_bias": -0.002578,
+        "slope_bias": -0.019447
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "mean",
+        "rmse_log": 1.119696,
+        "mape": 0.667303,
+        "mean_bias": -0.163618,
+        "sd_ratio": 0.791461,
+        "corr_bias": -0.050758,
+        "slope_bias": -0.243021
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "method": "median",
+        "rmse_log": 1.538796,
+        "mape": 0.784954,
+        "mean_bias": -0.19502,
+        "sd_ratio": 0.79691,
+        "corr_bias": -0.101613,
+        "slope_bias": -0.33724
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "group_median",
+        "rmse_log": 1.541156,
+        "mape": 0.757185,
+        "mean_bias": -0.446634,
+        "sd_ratio": 0.512697,
+        "corr_bias": -0.268891,
+        "slope_bias": -0.79898
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "iterative",
+        "rmse_log": 0.308933,
+        "mape": 0.180459,
+        "mean_bias": -0.058068,
+        "sd_ratio": 0.961172,
+        "corr_bias": 0.010934,
+        "slope_bias": -0.036539
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "knn",
+        "rmse_log": 0.319908,
+        "mape": 0.187728,
+        "mean_bias": -0.08977,
+        "sd_ratio": 0.841376,
+        "corr_bias": 0.005781,
+        "slope_bias": -0.070649
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.402773,
+        "sd_ratio": 0.595957,
+        "corr_bias": -0.00938,
+        "slope_bias": -0.06009
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "mean",
+        "rmse_log": 1.197073,
+        "mape": 0.663721,
+        "mean_bias": -0.402773,
+        "sd_ratio": 0.498843,
+        "corr_bias": -0.160746,
+        "slope_bias": -0.673646
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "method": "median",
+        "rmse_log": 1.647736,
+        "mape": 0.78981,
+        "mean_bias": -0.475209,
+        "sd_ratio": 0.510617,
+        "corr_bias": -0.337278,
+        "slope_bias": -0.912998
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "group_median",
+        "rmse_log": 1.616109,
+        "mape": 0.766906,
+        "mean_bias": -0.62943,
+        "sd_ratio": 0.318231,
+        "corr_bias": -0.475368,
+        "slope_bias": -1.207504
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "iterative",
+        "rmse_log": 0.304843,
+        "mape": 0.177321,
+        "mean_bias": -0.074849,
+        "sd_ratio": 0.985404,
+        "corr_bias": 0.01612,
+        "slope_bias": -0.039851
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "knn",
+        "rmse_log": 0.326401,
+        "mape": 0.188153,
+        "mean_bias": -0.143314,
+        "sd_ratio": 0.763303,
+        "corr_bias": 0.008197,
+        "slope_bias": -0.115323
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "listwise",
+        "rmse_log": null,
+        "mape": null,
+        "mean_bias": -0.574235,
+        "sd_ratio": 0.429317,
+        "corr_bias": -0.023293,
+        "slope_bias": -0.099577
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "mean",
+        "rmse_log": 1.303051,
+        "mape": 0.691235,
+        "mean_bias": -0.574235,
+        "sd_ratio": 0.303696,
+        "corr_bias": -0.304128,
+        "slope_bias": -1.068034
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "method": "median",
+        "rmse_log": 1.729672,
+        "mape": 0.798386,
+        "mean_bias": -0.658149,
+        "sd_ratio": 0.314738,
+        "corr_bias": -0.597465,
+        "slope_bias": -1.346272
+      }
+    ],
+    "imputation_tests": [
+      {
+        "mechanism": "MAR",
+        "rate": 0.1,
+        "friedman": 38.72,
+        "p_friedman": 0.0,
+        "best": "knn",
+        "second": "iterative",
+        "best_rmse": 0.281867,
+        "second_rmse": 0.29477,
+        "p_wilcoxon": 0.083984,
+        "best_wins": 8,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.335938
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.3,
+        "friedman": 39.28,
+        "p_friedman": 0.0,
+        "best": "knn",
+        "second": "iterative",
+        "best_rmse": 0.291961,
+        "second_rmse": 0.304845,
+        "p_wilcoxon": 0.003906,
+        "best_wins": 9,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.023438
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.5,
+        "friedman": 38.0,
+        "p_friedman": 0.0,
+        "best": "knn",
+        "second": "iterative",
+        "best_rmse": 0.297468,
+        "second_rmse": 0.302513,
+        "p_wilcoxon": 0.492188,
+        "best_wins": 5,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.984375
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.1,
+        "friedman": 36.8,
+        "p_friedman": 0.0,
+        "best": "iterative",
+        "second": "knn",
+        "best_rmse": 0.260865,
+        "second_rmse": 0.262065,
+        "p_wilcoxon": 0.921875,
+        "best_wins": 6,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.984375
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.3,
+        "friedman": 38.72,
+        "p_friedman": 0.0,
+        "best": "iterative",
+        "second": "knn",
+        "best_rmse": 0.260131,
+        "second_rmse": 0.267468,
+        "p_wilcoxon": 0.001953,
+        "best_wins": 10,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.017578
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.5,
+        "friedman": 39.28,
+        "p_friedman": 0.0,
+        "best": "iterative",
+        "second": "knn",
+        "best_rmse": 0.258929,
+        "second_rmse": 0.266896,
+        "p_wilcoxon": 0.001953,
+        "best_wins": 10,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.017578
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.1,
+        "friedman": 37.04,
+        "p_friedman": 0.0,
+        "best": "knn",
+        "second": "iterative",
+        "best_rmse": 0.31004,
+        "second_rmse": 0.31531,
+        "p_wilcoxon": 0.105469,
+        "best_wins": 8,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.335938
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.3,
+        "friedman": 40.0,
+        "p_friedman": 0.0,
+        "best": "iterative",
+        "second": "knn",
+        "best_rmse": 0.308933,
+        "second_rmse": 0.319908,
+        "p_wilcoxon": 0.001953,
+        "best_wins": 10,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.017578
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.5,
+        "friedman": 39.28,
+        "p_friedman": 0.0,
+        "best": "iterative",
+        "second": "knn",
+        "best_rmse": 0.304843,
+        "second_rmse": 0.326401,
+        "p_wilcoxon": 0.003906,
+        "best_wins": 9,
+        "reps": 10,
+        "p_friedman_holm": 0.0,
+        "p_wilcoxon_holm": 0.023438
+      }
+    ],
+    "outliers": [
+      {
+        "detector": "IQR (Tukey)",
+        "precision": 0.15398,
+        "recall": 0.556406,
+        "f1": 0.240976,
+        "recall_x10": 0.682073,
+        "recall_x100": 1.0,
+        "recall_x0.01": 0.0
+      },
+      {
+        "detector": "Isolation Forest",
+        "precision": 0.05375,
+        "recall": 0.055167,
+        "f1": 0.054326,
+        "recall_x10": 0.026567,
+        "recall_x100": 0.070405,
+        "recall_x0.01": 0.06559
+      },
+      {
+        "detector": "Log ölçekte robust z",
+        "precision": 1.0,
+        "recall": 0.344183,
+        "f1": 0.510496,
+        "recall_x10": 0.0,
+        "recall_x100": 0.510313,
+        "recall_x0.01": 0.503752
+      },
+      {
+        "detector": "Model artığı (karat + kalite)",
+        "precision": 0.806938,
+        "recall": 1.0,
+        "f1": 0.892838,
+        "recall_x10": 1.0,
+        "recall_x100": 1.0,
+        "recall_x0.01": 1.0
+      },
+      {
+        "detector": "Robust z (MAD)",
+        "precision": 0.131425,
+        "recall": 0.561604,
+        "f1": 0.212799,
+        "recall_x10": 0.698132,
+        "recall_x100": 1.0,
+        "recall_x0.01": 0.0
+      },
+      {
+        "detector": "z-skoru",
+        "precision": 1.0,
+        "recall": 0.222888,
+        "f1": 0.363316,
+        "recall_x10": 0.029725,
+        "recall_x100": 0.634866,
+        "recall_x0.01": 0.0
+      }
+    ],
+    "end_to_end": [
+      {
+        "column": "carat",
+        "before": 0.6983,
+        "after": 1.0
+      },
+      {
+        "column": "clarity",
+        "before": 0.9521,
+        "after": 0.993099
+      },
+      {
+        "column": "color",
+        "before": 0.9519,
+        "after": 0.968695
+      },
+      {
+        "column": "cut",
+        "before": 0.94385,
+        "after": 1.0
+      },
+      {
+        "column": "depth",
+        "before": 0.94875,
+        "after": 0.988647
+      },
+      {
+        "column": "price",
+        "before": 0.4788,
+        "after": 0.952743
+      }
+    ],
+    "duplicates": {
+      "seed": 2.0,
+      "precision": 0.995068,
+      "recall": 1.0,
+      "injected": 120.0,
+      "rows_after": 3999.4,
+      "rows_truth": 4000.0,
+      "ids_lost": 0.6
+    },
+    "rescaling": {
+      "seed": 10,
+      "carat_rescaled": 205,
+      "price_flagged": 376,
+      "carat_injected": 205,
+      "price_unit_injected": 290
+    }
+  }
+}

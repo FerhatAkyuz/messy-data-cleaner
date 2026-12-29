@@ -1,0 +1,9 @@
+column,dtype,kind,rows,nan,null_tokens,missing_share,unique,example
+Transaction ID,str,metin,10000,0,0,0.0,10000,"TXN_1961373, TXN_4977031, TXN_4271903"
+Item,str,kategorik,10000,0,969,0.0969,11,"Coffee, Cake, Cookie"
+Quantity,str,sayısal (metin),10000,0,479,0.0479,8,"2, 4, 5"
+Price Per Unit,str,sayısal (metin),10000,0,533,0.0533,9,"2.0, 3.0, 1.0"
+Total Spent,str,sayısal (metin),10000,0,502,0.0502,20,"4.0, 12.0, ERROR"
+Payment Method,str,kategorik,10000,0,3178,0.3178,6,"Credit Card, Cash, UNKNOWN"
+Location,str,kategorik,10000,0,3961,0.3961,5,"Takeaway, In-store, UNKNOWN"
+Transaction Date,str,tarih (metin),10000,0,460,0.046,368,"2023-09-08, 2023-05-16, 2023-07-19"
